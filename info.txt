@@ -1,0 +1,5 @@
+Info:
+this is for testers of stfs6
+each release will have whats new and what hasnt changed
+testers will use this information and try to break the game in any and every way possible
+a save file is provided with each version so you can just discard the old save file
